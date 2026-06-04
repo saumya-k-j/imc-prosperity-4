@@ -1,0 +1,3 @@
+# The traders only need the standard library plus the IMC-provided datamodel module.
+# For local backtesting we used jmerle's tool, which pulls in everything else:
+prosperity4btest
