@@ -102,3 +102,8 @@ for it.
 
 To the Prosperity moderators, to everyone who open-sourced their Prosperity 3 writeups (we read
 all of them), and to jmerle for the backtester and visualizer. License is MIT — see `LICENSE`.
+
+## Contributors
+
+- @saumya-k-j
+- Jihan Mankani (@Jihan-5)
